@@ -35,6 +35,11 @@
 
     Russian violin school wiki imslp
 
+    - leopold auer Violin master works and their interpretation
+    - cark flesch l'art de jouer de violon livre 2
+    - sevcik interpretation
+    
+
 
     achool jnterpretation violin
     - italian school violin -"violin making" -"violin maker"
