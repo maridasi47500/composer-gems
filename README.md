@@ -70,6 +70,10 @@ VIOLIN PLAYING AND MUSICAL PERFORMANCE as learnt in the Hochschulefiir Musik (Jo
 - - ![alt text](./viotti.png) 
 
 - ![alt text](./paganini.png)
+- (moses fantasy)
+
+- viotti
+- ![alt text](./viottistrok2.jpg) 
 
 - orchestrationresources.com/. /chapter-7-bowing-for-all-strings
 
